@@ -1,0 +1,18 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# PHP/XAMPP runtime files
+.phpunit.result.cache
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# User-generated/customer uploads
+uploads/*
+!uploads/.gitkeep

@@ -16,3 +16,4 @@ Thumbs.db
 # User-generated/customer uploads
 uploads/*
 !uploads/.gitkeep
+!uploads/.htaccess
